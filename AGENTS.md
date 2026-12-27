@@ -4,6 +4,8 @@ This repository stores structured notes for research papers.
 
 - Reusable workflows live in `.agents/skills/`. Use the matching skill for
   paper reading, document-to-Markdown conversion, or knowledge-graph updates.
+- For PDF paper notes, use `datalab-convert` in accurate mode to create
+  `resources/paper.md` before starting the reading passes.
 - Keep paper notes under `{year}/{Paper_Title}/README.md` with supporting
   material in the note's `resources/` directory.
 - Preserve the existing folder naming and note format unless the user requests

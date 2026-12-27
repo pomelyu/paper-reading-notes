@@ -23,6 +23,12 @@ the filename, a quick skim of the abstract, or the URL). Use those to derive
 the output folder path (`{year}/{Paper_Title}/`), create it along with the
 `resources/` subdirectory.
 
+For any PDF source, including a PDF obtained from arXiv or another URL,
+download it locally if needed and follow [datalab-convert](../datalab-convert/SKILL.md)
+before Pass 1. Use the verified `resources/paper.md` for all passes and
+check ambiguous equations, tables and figures against the PDF. If conversion
+fails, report the blocker and stop before drafting the note.
+
 ---
 
 ## Find associated links
@@ -253,9 +259,7 @@ use the arXiv submission year.
 Example: `Real-Time Radiance Fields for Single-Image Portrait View Synthesis`
 → `Real-Time_Radiance_Fields_for_Single-Image_Portrait_View_Synthesis`
 
-The `resources/` subdirectory holds the MinerU-converted `paper.md` (if
-conversion was run) plus any screenshots or figures extracted from the PDF.
-Create it before running `mineru_doc2md` so the output lands there directly.
+Keep the converted `paper.md`, extracted images and screenshots in `resources/`.
 
 ### Handling abbreviations
 
@@ -344,7 +348,7 @@ symbols throughout all four passes:
 - Use `` $`expression`$ `` instead of `$expression$` when the expression
   contains `}_` (e.g., `` $`\tilde{s}_i`$ `` not `$\tilde{s}_i$`).
 
-The MinerU-converted `paper.md` in `resources/` may use these font
+The Datalab-converted `paper.md` in `resources/` may use these font
 commands — simplify them when writing the README.
 
 If the paper is long and you are missing key sections (e.g., the appendix or
