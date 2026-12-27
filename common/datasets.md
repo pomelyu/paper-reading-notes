@@ -60,6 +60,8 @@ Dataset names are canonical identifiers used by the knowledge-graph rebuild.
 | FlyingThings3D | — | VGGT | — |
 | GEO-Bench | — | DINOv3 | GEO-Bench |
 | GLUE | QLoRA | QLoRA | GLUE |
+| Granular Manipulation | DINO-WM | DINO-WM | — |
+| GranularRandom | — | DINO-WM | DINO-WM |
 | GSM8K | — | AWQ | — |
 | GSO | — | VGGT | — |
 | H3DS | — | Live 3D Portrait | H3DS |
@@ -70,7 +72,7 @@ Dataset names are canonical identifiers used by the knowledge-graph rebuild.
 | HOT3D | VGGT-Ω | — | — |
 | HyperNeRF | 4D LangSplat, 4DGS | 4D LangSplat, 4DGS | HyperNeRF |
 | HyperSim | VGGT, VGGT-Ω | — | — |
-| ImageNet-1k | DINOv3, Efficient Multi-Camera Tokenization with Triplanes for End-to-End Driving | DINOv3 | ImageNet |
+| ImageNet-1k | DINO-WM, DINOv3, Efficient Multi-Camera Tokenization with Triplanes for End-to-End Driving | DINOv3 | ImageNet |
 | Instruct-NeRF2NeRF | — | Gaussian Grouping | Instruct-NeRF2NeRF |
 | iSAID | — | DINOv3 | iSAID |
 | KITTI | HUGSIM | DINOv3, DUSt3R, HUGSIM, Street Gaussians | KITTI |
@@ -129,12 +131,17 @@ Dataset names are canonical identifiers used by the knowledge-graph rebuild.
 | Penn Treebank | — | AQLM | — |
 | Pile Common Crawl | — | QLoRA | The Pile |
 | PIQA | — | QLoRA | PIQA |
+| PointMaze | DINO-WM | DINO-WM | D4RL |
 | PointOdyssey | VGGT | — | — |
+| Push-T | DINO-WM | DINO-WM | Diffusion Policy |
+| PushObj | DINO-WM | DINO-WM | DINO-WM |
+| Reacher | DINO-WM | DINO-WM | DeepMind Control Suite |
 | RealEstate10K | — | DUSt3R, VGGT | — |
 | RedPajama-v1 | AQLM | — | — |
 | Ref-DAVIS | — | DEVA | — |
 | Ref-YouTubeVOS | — | DEVA | — |
 | Replica | VGGT, VGGT-Ω | Gaussian Grouping, MonoGS, ObjectGS | — |
+| Rope Manipulation | DINO-WM | DINO-WM | AdaptiGraph |
 | SA-1B | SAM, SAM2 | — | SAM |
 | SA-V | SAM2 | SAM2 | SAM2 |
 | SAIL-VOS | VGGT-Ω | — | — |
@@ -172,6 +179,8 @@ Dataset names are canonical identifiers used by the knowledge-graph rebuild.
 | Virtual KITTI | VGGT, VGGT-Ω | — | — |
 | Virtual KITTI 2 | HUGSIM | HUGSIM | — |
 | VR-NeRF | — | Scaffold-GS | — |
+| Wall | DINO-WM | DINO-WM | DINO-WM |
+| WallRandom | DINO-WM | DINO-WM | DINO-WM |
 | Waymo Open Dataset | DUSt3R, Efficient Multi-Camera Tokenization with Triplanes for End-to-End Driving, HUGSIM, Street Gaussians, VGGT-Ω | BEVFormer, Efficient Multi-Camera Tokenization with Triplanes for End-to-End Driving, HUGSIM, Street Gaussians | Waymo Open Dataset |
 | Waymo Vision-Based End-to-End Driving Dataset (WaymoE2E) | NoRD | NoRD | Waymo Vision-Based End-to-End Driving Dataset |
 | WikiText-2 | — | AQLM, AWQ | — |

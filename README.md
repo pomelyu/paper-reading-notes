@@ -96,6 +96,7 @@
       <li>Beat by FP8 inference and MoE VRAM offload.</li>
     </ul>
   </details></li>
+  <li><a href="2024/DINO-WM-_World_Models_on_Pre-trained_Visual_Features_enable_Zero-shot_Planning/">(DINO-WM) DINO-WM: World Models on Pre-trained Visual Features enable Zero-shot Planning</a></li>
 </ul>
 
 ### 2023

@@ -10,6 +10,7 @@ Shared abbreviation reference for all paper notes. See individual notes for pape
 | BA | Bundle Adjustment | Joint non-linear optimization of camera poses and 3D point positions to minimize reprojection error. |
 | Beam search | — | Decoding strategy that keeps the top-k highest-probability partial sequences (the "beam") at each step, expanding each and retaining the best k, to approximate the most likely full output instead of greedily taking one token. |
 | BEV | Bird's-Eye-View | Top-down 2D representation of a scene in the ego-vehicle ground plane; the standard coordinate frame for autonomous-driving perception fused across sensors and consumed by planning. |
+| CEM | Cross-Entropy Method | Refit a sampling distribution to the best candidates at each iteration. |
 | CoT | Chain-of-Thought | Prompting/generation scheme where a model produces intermediate reasoning steps before its final answer, improving performance on multi-step tasks. |
 | DeformAttn | Deformable Attention | Sparse attention (Deformable DETR, ICLR 2021) where each query predicts a small set of K sampling offsets around a reference point plus K softmax weights, then bilinearly samples the value feature map at those K points and takes a weighted sum — O(K) cost independent of feature-map size. See [DeformAttn.py](DeformAttn.py) for a minimal implementation. |
 | DETR | DEtection TRansformer | End-to-end object detector that treats detection as set prediction, using a transformer and bipartite (Hungarian) matching to remove hand-crafted components like NMS. |
@@ -24,6 +25,7 @@ Shared abbreviation reference for all paper notes. See individual notes for pape
 | LPIPS | Learned Perceptual Image Patch Similarity | Perceptual image-distance metric computed from differences between deep-network features; lower values indicate closer perceptual similarity. |
 | MoE | Mixture of Experts | Architecture where a learned router activates only a few expert FFN sublayers per token, decoupling total parameter count from per-token compute (e.g., Mixtral). |
 | MOT | Multi-Object Tracking | Perception task of detecting objects and maintaining a consistent identity for each across frames; nuScenes reports AMOTA/AMOTP and ID-switches (IDS). |
+| MPC | Model Predictive Control | Optimize a finite action horizon, execute a prefix and replan from fresh observations. |
 | MTL | Multi-Task Learning | Training one shared model on several tasks at once (usually a shared backbone with per-task heads); can share useful features but risks "negative transfer" between conflicting tasks. |
 | MVS | Multi-View Stereo | Dense 3D reconstruction from multiple calibrated images by finding per-pixel depth via multi-view photo-consistency. |
 | NDS | nuScenes Detection Score | Composite 3D-detection metric of the nuScenes benchmark combining mAP with five true-positive error terms (translation, scale, orientation, velocity, attribute); higher is better. |

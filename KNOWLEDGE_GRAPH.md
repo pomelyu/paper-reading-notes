@@ -523,6 +523,8 @@ graph TD
 | FlyingThings3D | — | VGGT | — |
 | GEO-Bench | — | DINOv3 | GEO-Bench |
 | GLUE | QLoRA | QLoRA | GLUE |
+| Granular Manipulation | DINO-WM | DINO-WM | — |
+| GranularRandom | — | DINO-WM | DINO-WM |
 | GSM8K | — | AWQ | — |
 | GSO | — | VGGT | — |
 | H3DS | — | Live 3D Portrait | H3DS |
@@ -533,7 +535,7 @@ graph TD
 | HOT3D | VGGT-Ω | — | — |
 | HyperNeRF | 4D LangSplat, 4DGS | 4D LangSplat, 4DGS | HyperNeRF |
 | HyperSim | VGGT, VGGT-Ω | — | — |
-| ImageNet-1k | DINOv3, Efficient Multi-Camera Tokenization with Triplanes for End-to-End Driving | DINOv3 | ImageNet |
+| ImageNet-1k | DINO-WM, DINOv3, Efficient Multi-Camera Tokenization with Triplanes for End-to-End Driving | DINOv3 | ImageNet |
 | Instruct-NeRF2NeRF | — | Gaussian Grouping | Instruct-NeRF2NeRF |
 | Internal 20,000-hour multi-country driving dataset | Efficient Multi-Camera Tokenization with Triplanes for End-to-End Driving, Flex | Flex | — |
 | internal annotated video collection | VGGT-Ω | — | — |
@@ -600,12 +602,17 @@ graph TD
 | Penn Treebank | — | AQLM | — |
 | Pile Common Crawl | — | QLoRA | The Pile |
 | PIQA | — | QLoRA | PIQA |
+| PointMaze | DINO-WM | DINO-WM | D4RL |
 | PointOdyssey | VGGT | — | — |
+| Push-T | DINO-WM | DINO-WM | Diffusion Policy |
+| PushObj | DINO-WM | DINO-WM | DINO-WM |
+| Reacher | DINO-WM | DINO-WM | DeepMind Control Suite |
 | RealEstate10K | — | DUSt3R, VGGT | — |
 | RedPajama-v1 | AQLM | — | — |
 | Ref-DAVIS | — | DEVA | — |
 | Ref-YouTubeVOS | — | DEVA | — |
 | Replica | VGGT, VGGT-Ω | Gaussian Grouping, MonoGS, ObjectGS | — |
+| Rope Manipulation | DINO-WM | DINO-WM | AdaptiGraph |
 | SA-1B | SAM, SAM2 | — | SAM |
 | SA-V | SAM2 | SAM2 | SAM2 |
 | SAIL-VOS | VGGT-Ω | — | — |
@@ -643,6 +650,8 @@ graph TD
 | Virtual KITTI | VGGT, VGGT-Ω | — | — |
 | Virtual KITTI 2 | HUGSIM | HUGSIM | — |
 | VR-NeRF | — | Scaffold-GS | — |
+| Wall | DINO-WM | DINO-WM | DINO-WM |
+| WallRandom | DINO-WM | DINO-WM | DINO-WM |
 | Waymo Open Dataset | DUSt3R, Efficient Multi-Camera Tokenization with Triplanes for End-to-End Driving, HUGSIM, Street Gaussians, VGGT-Ω | BEVFormer, Efficient Multi-Camera Tokenization with Triplanes for End-to-End Driving, HUGSIM, Street Gaussians | Waymo Open Dataset |
 | Waymo Vision-Based End-to-End Driving Dataset (WaymoE2E) | NoRD | NoRD | Waymo Vision-Based End-to-End Driving Dataset |
 | WikiText-2 | — | AQLM, AWQ | — |
@@ -665,6 +674,7 @@ Only glossary-linked footnotes create `uses_term` relationships.
 | BA | VGGT: Visual Geometry Grounded Transformer |
 | Beam search | Efficient Memory Management for Large Language Model Serving with PagedAttention |
 | BEV | BEVFormer: Learning Bird's-Eye-View Representation from Multi-Camera Images via Spatiotemporal Transformers, DETR3D: 3D Object Detection from Multi-view Images via 3D-to-2D Queries, DSDrive: Distilling Large Language Model for Lightweight End-to-End Autonomous Driving with Unified Reasoning and Planning, Efficient Multi-Camera Tokenization with Triplanes for End-to-End Driving, FlashOcc: Fast and Memory-Efficient Occupancy Prediction via Channel-to-Height Plugin, Lift, Splat, Shoot: Encoding Images from Arbitrary Camera Rigs by Implicitly Unprojecting to 3D, OpenDriveVLA: Towards End-to-end Autonomous Driving with Large Vision Language Action Model, Planning-oriented Autonomous Driving, Towards Efficient and Effective Multi-Camera Encoding for End-to-End Driving |
+| CEM | DINO-WM: World Models on Pre-trained Visual Features enable Zero-shot Planning |
 | CoT | DSDrive: Distilling Large Language Model for Lightweight End-to-End Autonomous Driving with Unified Reasoning and Planning, DriveVLM: The Convergence of Autonomous Driving and Large Vision-Language Models, NoRD: A Data-Efficient Vision-Language-Action Model that Drives without Reasoning |
 | DETR | BEVFormer: Learning Bird's-Eye-View Representation from Multi-Camera Images via Spatiotemporal Transformers, DETR3D: 3D Object Detection from Multi-view Images via 3D-to-2D Queries, Planning-oriented Autonomous Driving, YOLOv10: Real-Time End-to-End Object Detection |
 | DPT | DINOv3, DUSt3R: Geometric 3D Vision Made Easy, VGGT-Ω, VGGT: Visual Geometry Grounded Transformer |
@@ -677,6 +687,7 @@ Only glossary-linked footnotes create `uses_term` relationships.
 | LoRA | Medusa: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads, QLoRA: Efficient Finetuning of Quantized LLMs |
 | LPIPS | Efficient Multi-Camera Tokenization with Triplanes for End-to-End Driving |
 | MoE | AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration |
+| MPC | DINO-WM: World Models on Pre-trained Visual Features enable Zero-shot Planning |
 | MTL | Planning-oriented Autonomous Driving |
 | MVS | DUSt3R: Geometric 3D Vision Made Easy, VGGT: Visual Geometry Grounded Transformer |
 | NDS | BEVFormer: Learning Bird's-Eye-View Representation from Multi-Camera Images via Spatiotemporal Transformers, DETR3D: 3D Object Detection from Multi-view Images via 3D-to-2D Queries |
